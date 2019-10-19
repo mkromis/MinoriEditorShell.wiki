@@ -30,7 +30,13 @@ way of separating out the code for each part of your application.
 
 ## Documentation
 
-[Getting Started](GettingStarted.md)
+[Getting Started](Getting-Started)
+
+## Modules used
+
+* [MinoriEditorShell](http://nuget.org/packages/MinoriEditorShell/)
+* [MinoriEditorShell.Ribbon](http://nuget.org/packages/MinoriEditorShell.Ribbon/)
+* [MinoriEditorShell.VirtualCanvas](http://nuget.org/packages/MinoriEditorShell.VirtualCanvas/)
 
 ## Acknowledgements
 
