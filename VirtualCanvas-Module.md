@@ -26,7 +26,9 @@ This handles objects that get created when in view and destroyed when leaving vi
 
 This happens in 2 basic parts
 
-Create a view model that inherits from ```MinoriEditorShell.VirtualCanvas.ViewModels.MesVirtualCanvasViewModel```. This should handle all necessary adding items to the Graph.VirtualChildren. If using the split method, the IVirtualChild may need to created in platform module and injected into the core classes. (See demo for a sample)
+Create a view model that inherits from ```IMesVirtualCanvas```. This should handle all necessary adding items to the Graph.VirtualChildren. If using the split method, the IVirtualChild may need to created in platform module and injected into the core classes. 
+
+The demo also inherits from MesDocument : IMesVirtualCanvas as a single control document.
 
 The second part handles the UI control. For this example we are using a WPF object.
 Add a reference to the namespace and embed the object.
@@ -50,7 +52,7 @@ Then add the code behind.
 ```csharp
             DataContextChanged += (s, e) =>
             {
-                MesVirtualCanvasViewModel dc = (MesVirtualCanvasViewModel)DataContext;
+                IMesVirtualCanvas dc = (IMesVirtualCanvas)DataContext;
                 Graph.UseDefaultControls(dc);
             };
 ```
