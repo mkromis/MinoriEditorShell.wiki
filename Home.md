@@ -31,7 +31,7 @@ way of separating out the code for each part of your application.
 ## Documentation
 
 * [Getting Started](Getting-Started)
-* [Virtual Canvas Module](VirtualCanvas)
+* [Virtual Canvas Module](VirtualCanvas%20Module)
 
 ## Modules used
 
