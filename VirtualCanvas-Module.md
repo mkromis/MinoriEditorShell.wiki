@@ -13,12 +13,12 @@ This handles objects that get created when in view and destroyed when leaving vi
 
 ## Main Services Provided
 
-* IMesAutoScroll -- Platform Scrolling support
-* IMesContentCanvas -- Platform overall control.
-* IMesMapZoom -- Platform zooming 
-* IMesPan -- Platform panning control
-* IMesRectangleSelectionGesture -- Platform rectangle UI drawing
-* IMesVirtualCanvas -- The document interface for the view model
+* IMesAutoScroll -- Platform scrolling support.
+* IMesContentCanvas -- Platform canvas control.
+* IMesMapZoom -- Platform zooming control. 
+* IMesPan -- Platform panning control.
+* IMesRectangleSelectionGesture -- Platform rectangle UI drawing.
+* IMesVirtualCanvas -- The main interface that controls the CanvasControl. This can be used in netstandard space.
 * IMesVirtualCanvasControl -- Interface to the UI control, use platform namespace for control (ie. Graph)
 * IMesVirtualChild -- Platform interface to child to create necessary visuals
 
@@ -56,6 +56,6 @@ Then add the code behind.
                 Graph.UseDefaultControls(dc);
             };
 ```
-## Resources
+## Acknowledgements
 
 * Chris Lovett -- Original inspiration [A Simple Virtual Canvas.doc](https://raw.github.com/TorisanKitsune/MinoriEditorShell/maste/Modules/MinoriEditorShell.VirtualCanvas/Documentation/A%20Simple%20Virtual%20Canvas.doc)
