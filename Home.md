@@ -30,8 +30,8 @@ way of separating out the code for each part of your application.
 
 ## Documentation
 
-[Getting Started](Getting-Started)
-[Virtual Canvas Module](VirtualCanvas)
+* [Getting Started](Getting-Started)
+* [Virtual Canvas Module](VirtualCanvas)
 
 ## Modules used
 
