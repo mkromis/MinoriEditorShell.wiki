@@ -58,4 +58,4 @@ Then add the code behind.
 ```
 ## Acknowledgements
 
-* Chris Lovett -- Original inspiration [A Simple Virtual Canvas.doc](https://raw.github.com/TorisanKitsune/MinoriEditorShell/maste/Modules/MinoriEditorShell.VirtualCanvas/Documentation/A%20Simple%20Virtual%20Canvas.doc)
+* Chris Lovett -- Original inspiration [A Simple Virtual Canvas.doc](https://raw.github.com/TorisanKitsune/MinoriEditorShell/master/Modules/MinoriEditorShell.VirtualCanvas/Documentation/A%20Simple%20Virtual%20Canvas.doc)
