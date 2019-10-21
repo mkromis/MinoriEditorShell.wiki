@@ -49,7 +49,7 @@ way of separating out the code for each part of your application.
 
 * Many of the original ideas, and much of the early code came from [Tim Jones](https://github.com/tgjones/), 
   creator of the [Gemini](https://github.com/tgjones/gemini/) framework. I have extended and modified 
-  his code to integrate better with MvvmCore, and AvalonDock 2.0, which natively supports MVVM-style binding.
+  his code to integrate better with MvvmCore, and various improvements.
 
 MinoriEditorStudio is not the only WPF framework for building IDE-like applications. Here are some others:
 * [Gemini](https://github.com/tgjones/gemini/) - Basis of this project
