@@ -40,6 +40,7 @@ way of separating out the code for each part of your application.
 ## Documentation
 
 * [Getting Started](Getting-Started)
+* [Main Module](Main%20Module)
 * [Ribbon Module](Ribbon%20Module)
 * [VirtualCanvas Module](VirtualCanvas%20Module)
 
