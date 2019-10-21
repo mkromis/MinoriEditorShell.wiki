@@ -34,5 +34,5 @@ This will tie into the appropriate themes and setup main window.
 
 ## Acknowledgements
 
-* [Fluent.Ribbon](https://github.com/fluentribbon/Fluent.Ribbon) for haveing a great ribbon setup. 
+* [Fluent.Ribbon](https://github.com/fluentribbon/Fluent.Ribbon) for having a great ribbon setup. 
 * [Documentation](https://fluentribbon.github.io/) for ribbon.
