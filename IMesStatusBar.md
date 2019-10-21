@@ -1,6 +1,6 @@
 ## What does it do
 
-Sets up the statusbar for easy access.
+Sets up a standard statusbar for easy access. This allows the user to use this or make their own statusbar control.
 
 ## Supported Platforms
 * WPF (Framework)
